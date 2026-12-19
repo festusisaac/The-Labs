@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "AI Safety & Behaviour Evaluation Lab"
+abstract: >-
+  An open-source workbench that measures how language models behave: sycophancy,
+  over- and under-refusal, consistency, evaluation awareness, and whether safety
+  holds in Hausa, Yoruba, Igbo and Nigerian Pidgin as well as it does in English.
+  This version contains the evaluation software and starter datasets, and reports
+  no findings.
+authors:
+  - given-names: Festus
+    family-names: Isaac
+    orcid: "https://orcid.org/0009-0008-7079-6717"
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/festusisaac/The-Labs"
+keywords:
+  - AI safety
+  - language models
+  - evaluation
+  - multilingual
+  - Hausa
+  - Yoruba
+  - Igbo
+  - Nigerian Pidgin
