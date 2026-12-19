@@ -13,6 +13,8 @@ authors:
     family-names: Isaac
     orcid: "https://orcid.org/0009-0008-7079-6717"
 version: 0.1.0
+date-released: "2026-12-19"
+doi: 10.5281/zenodo.25428086
 license: MIT
 repository-code: "https://github.com/festusisaac/The-Labs"
 keywords:

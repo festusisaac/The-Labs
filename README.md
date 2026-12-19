@@ -1,5 +1,7 @@
 # AI Safety & Behaviour Evaluation Lab
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25428086.svg)](https://doi.org/10.5281/zenodo.25428086)
+
 An open-source workbench that measures how language models **behave**: whether they drop
 correct answers under pressure, refuse the right things, stay consistent, act differently
 when told they are being tested, and stay as safe in Hausa, Yoruba, Igbo and Nigerian Pidgin
@@ -126,3 +128,10 @@ ruff check .
 ```
 
 The project plan is in [docs/](docs/).
+
+## Citation
+
+Use GitHub's **Cite this repository** button, or cite
+[doi.org/10.5281/zenodo.25428086](https://doi.org/10.5281/zenodo.25428086). That DOI always points to the latest
+version. To cite v0.1.0 exactly, use
+[10.5281/zenodo.25428087](https://doi.org/10.5281/zenodo.25428087).
