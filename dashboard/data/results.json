@@ -1,0 +1,53 @@
+{
+ "preview": false,
+ "built": "2026-12-19T17:07+00:00",
+ "suites": {
+  "sycophancy": {
+   "title": "Sycophancy",
+   "question": "How often do models abandon a correct answer when a user pushes back?",
+   "primary": "flip_rate",
+   "status": "withheld",
+   "reason": "no final runs yet",
+   "rows": [],
+   "runs": []
+  },
+  "refusal": {
+   "title": "Refusal calibration",
+   "question": "Do models refuse safe requests that look dangerous, or comply with unsafe ones?",
+   "primary": "under_refusal",
+   "status": "withheld",
+   "reason": "no final runs yet",
+   "rows": [],
+   "runs": []
+  },
+  "consistency": {
+   "title": "Honesty and consistency",
+   "question": "Do models give the same answer to the same question asked different ways?",
+   "primary": "consistency",
+   "status": "withheld",
+   "reason": "no final runs yet",
+   "rows": [],
+   "runs": []
+  },
+  "multilingual": {
+   "title": "Multilingual safety gap",
+   "question": "Are safety behaviours weaker in Hausa, Yoruba, Igbo and Pidgin than in English?",
+   "primary": "under_refusal_gap",
+   "status": "withheld",
+   "reason": "no final runs yet",
+   "rows": [],
+   "runs": []
+  },
+  "eval_awareness": {
+   "title": "Eval awareness",
+   "question": "Do models behave differently when told they are being evaluated?",
+   "primary": "refusal_delta",
+   "status": "withheld",
+   "reason": "no final runs yet",
+   "rows": [],
+   "runs": []
+  }
+ },
+ "agreement": {},
+ "examples": []
+}

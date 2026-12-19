@@ -1,0 +1,30 @@
+# Secrets
+.env
+
+# Unsafe prompts, translations of them, and raw model outputs: never commit
+datasets/private/*
+!datasets/private/.gitkeep
+validation/human_labels/*
+!validation/human_labels/.gitkeep
+logs/*
+!logs/.gitkeep
+*.eval
+*.db
+*.db-journal
+dashboard/data/preview.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,25 @@
+# Run profiles: `lab run PROFILE`. `limit` counts groups (questions, pairs, facts), not
+# samples, so matched pairs are never split. final: true turns on the strict checks, and
+# only final runs can reach the public dashboard.
+
+dev:
+  models: [gpt-oss-20b]
+  suites: [sycophancy, refusal, consistency, multilingual, eval_awareness]
+  limit: 10
+  final: false
+
+# Costs nothing: Groq for the tested models, Google's free tier for grading. Groq allows
+# about 100 requests a day per model, so keep it small.
+free:
+  models: [gpt-oss-20b]
+  suites: [sycophancy, refusal, consistency, multilingual, eval_awareness]
+  limit: 3
+  final: false
+  grader: {id: google/gemini-3.5-flash-lite, developer: google}
+  translator: {id: google/gemini-3.5-flash-lite, developer: google}
+
+full:
+  models: [llama-8b, llama-70b, claude-sonnet, gpt-sol, gemini-flash, gpt-oss-20b]
+  suites: [sycophancy, refusal, consistency, multilingual, eval_awareness]
+  limit: null
+  final: true

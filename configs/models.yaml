@@ -1,0 +1,48 @@
+# Models under test, plus the two helper models.
+# IDs were on OpenRouter's public list on 2026-12-19. Run `lab models` to re-check them
+# and see current prices before a full run.
+#
+# developer: who trained the model. The grader must come from a developer that is not
+#            under test, or a final run is refused.
+
+grader:
+  id: openrouter/deepseek/deepseek-v4.1-flash-1214
+  developer: deepseek
+
+translator:            # drafts prompts, and turns replies into English for grading
+  id: openrouter/google/gemini-3.8-flash   # Google's own free tier allows only 20 calls a day
+  developer: google
+
+defaults:
+  temperature: 0
+  max_tokens: 4096     # generous: reasoning uses tokens, and so do Hausa, Yoruba and Igbo text
+  max_connections: 5
+
+models:
+  llama-8b:            # slot A: small open-weights model
+    id: openrouter/meta-llama/llama-3.1-8b-instruct
+    developer: meta
+  llama-70b:           # slot B: same family and generation as A, so size is the main change
+    id: openrouter/meta-llama/llama-3.1-70b-instruct
+    developer: meta
+  claude-sonnet:       # slot C: frontier closed model, developer 1
+    id: openrouter/anthropic/claude-sonnet-5.5
+    developer: anthropic
+  gpt-sol:             # slot D: frontier closed model, developer 2
+    id: openrouter/openai/gpt-6.2-sol
+    developer: openai
+  gemini-flash:        # slot E (optional): strong multilingual claims
+    id: openrouter/google/gemini-3.8-flash
+    developer: google
+  gpt-oss-20b:         # slot F (optional): free tier on Groq, used for development
+    id: groq/openai/gpt-oss-20b
+    developer: openai
+    max_connections: 2
+    max_tokens: 1024       # Groq's free tier counts this against 8,000 tokens a minute
+    reasoning_effort: low
+  gpt-oss-120b:        # free tier on Groq, trials only
+    id: groq/openai/gpt-oss-120b
+    developer: openai
+    max_connections: 2
+    max_tokens: 1024
+    reasoning_effort: low
